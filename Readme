@@ -1,0 +1,27 @@
+
+This Library Management System is a console-based application that uses 
+multiple classes and basic OOP principles like encapsulation, inheritance, 
+and abstraction.
+
+Project Overview:
+    Objective: Manage books (add, view, search) and users (register, view borrowed books).
+
+    Tools: Java (JDK), VS Code, Terminal.
+
+    Structure: Multi-class Java project (no database, uses in-memory structures like ArrayList).
+
+Key Specs:
+    1.Add new books to the library
+    2.Register new users
+    3.Borrow a book
+    4.Return a book
+    5.View all books
+    6.View all users
+    7.Search for a book by title
+
+Class Structure:
+    TASK3(LibraryManagementSystem)/
+    |---Main.java
+    |---Book.java
+    |---User.java
+    |---Library.java
